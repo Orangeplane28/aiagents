@@ -1,0 +1,25 @@
+Metadata-Version: 2.4
+Name: ai-coding-agent-backend
+Version: 0.1.0
+Summary: LangGraph + FastAPI + MCP AI coding agent
+Requires-Python: >=3.11
+Requires-Dist: fastapi
+Requires-Dist: uvicorn[standard]
+Requires-Dist: pydantic>=2
+Requires-Dist: langgraph
+Requires-Dist: langchain-core
+Requires-Dist: anthropic
+Requires-Dist: google-generativeai
+Requires-Dist: httpx
+Requires-Dist: psycopg[binary]
+Requires-Dist: sqlalchemy
+Requires-Dist: python-dotenv
+Requires-Dist: pgvector
+Requires-Dist: asyncpg
+Requires-Dist: tenacity
+Requires-Dist: requests
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
+Requires-Dist: pytest-asyncio; extra == "dev"
+Requires-Dist: black; extra == "dev"
+Requires-Dist: ruff; extra == "dev"
